@@ -11,9 +11,11 @@ let placemark = new ymaps.Placemark([55.095874, 36.517316], {
   balloonContent:`
   <div class='balloon'>
   <div class='ball-name'>СНТ \"Венера\"</div>
-  <div class='ball-phone'>Телефон\:Председатель Потехо А.И. + 7 910-910-41-11, 
+  <div class='ball-phone'>Телефон\:Председатель  + 7 910-910-41-11, 
          </div>
-  <div class='ball-phone'>Телефон\:Бухгалтер Милакина Ольга  + 7 951-325-73-38, milakinaolga@mail.ru</div>
+         //Потехо А.И.
+  <div class='ball-phone'>Телефон\:Бухгалтер   + 7 951-325-73-38, milakinaolga@mail.ru</div>
+  // Милакина Ольга
   <div class='ball-address'>Юридический Адрес\:249010, Калужская область, Боровский район, деревня Городня</div>
   </div>
   `
